@@ -33,32 +33,6 @@ If you prefer to update the settings manually via the configuration file, follow
 
 ---
 
-## **💾 Updating Values Dynamically in C++**
-If you need to modify these settings at runtime and save them, you can use the following code:
-
-```cpp
-#include "TCMathConfig.h"
-
-void UpdateInterpolationSettings()
-{
-    // Get the mutable config object
-    UTCMathConfig* Settings = GetMutableDefault<UTCMathConfig>();
-
-    if (Settings)
-    {
-        // Modify values
-        Settings->FloatInterpolationDeadZone = 0.15f;
-        Settings->VectorInterpolationDeadZone = 0.55f;
-        Settings->RotatorInterpolationDeadZone = 1.2f;
-
-        // Save the updated config to DefaultEngine.ini
-        Settings->SaveConfig();
-    }
-}
-```
-
----
-
 ## **🛠️ Debugging & Verification**
 - To check if the values are being applied correctly, you can log them:
   ```cpp
