@@ -1,23 +1,3 @@
-This document provides detailed information on two core utility functions: **ExponentialDecayInterp** and **ComputeOvoidIntersection**, along with their Blueprint-exposed counterparts. These functions provide advanced interpolation and geometric calculations for Unreal Engine.
-
-## 📌 Summary
-
-| Function Name                  | Type        | Description                                              |
-|--------------------------------|------------|----------------------------------------------------------|
-| `ExponentialDecayInterp`       | C++        | Smooth interpolation using exponential decay.            |
-| `FExponentialDecayInterp`     | Blueprint  | Blueprint version of `ExponentialDecayInterp` for float.          |
-| `VExponentialDecayInterp`     | Blueprint  | Blueprint version of `ExponentialDecayInterp` for FVector.          |
-| `V2DExponentialDecayInterp`     | Blueprint  | Blueprint version of `ExponentialDecayInterp` for FVector2D.          |
-| `RExponentialDecayInterp`     | Blueprint  | Blueprint version of `ExponentialDecayInterp` for FRotators.          |
-| `ComputeOvoidIntersection`     | C++        | Computes where a direction vector intersects an ovoid.  |
-| `VComputeOvoidIntersection`   | Blueprint  | Blueprint version of `ComputeOvoidIntersection` for FVector.        |
-| `V2DComputeOvoidIntersection`   | Blueprint  | Blueprint version of `ComputeOvoidIntersection` for FVector2D.        |
-| `DrawDebugOvoid`               | Debug      | Draws debug visualization of the ovoid and intersection. |
-
----
-
-## 📌 Exponential Decay Interpolation
-
 ### `ExponentialDecayInterp`
 
 #### Description
